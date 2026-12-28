@@ -4,7 +4,7 @@ const siteContent = {
         heading: "MAIN GALLERY TITLE",
         description: "Welcome to my portfolio. Put a short professional biography or artist statement here. Let visitors know who you are, what you specialize in, and what tools or mediums you use.",
         images: [
-            { src: "images/folder1/c2.39-size.png", title: "concept work: minecraft environment", desc: "Short volunteer work for a indie project" },
+            { src: "Illustration/c2.39 size.png", title: "concept work: minecraft environment", desc: "Short volunteer work for a indie project" },
             { src: "images/folder1/image2.jpg", title: "Artwork Title 2", desc: "Short description of the artwork" },
             { src: "images/folder1/image3.jpg", title: "Artwork Title 3", desc: "Short description of the artwork" },
         ]
